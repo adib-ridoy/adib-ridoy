@@ -4,7 +4,7 @@ I’m Adib, a Computer Science graduate based in Dhaka, Bangladesh.
 
 I enjoy building web and mobile applications and solving practical problems.
 
-I’m currently working on backend systems, APIs, and traffic-control simulations.
+I’m currently working on backend systems, APIs.
 
 My main tools include Node.js, ASP.NET Core, React, Flutter, PostgreSQL, Docker, and Git.
 
