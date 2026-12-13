@@ -1,4 +1,14 @@
-## Hi there 👋
+### Hey there! 👋
+
+I’m Adib, a Computer Science graduate based in Dhaka, Bangladesh.
+
+I enjoy building web and mobile applications and solving practical problems.
+
+I’m currently working on backend systems, APIs, and traffic-control simulations.
+
+My main tools include Node.js, ASP.NET Core, React, Flutter, PostgreSQL, Docker, and Git.
+
+You can reach me at [adibridoy@gmail.com](mailto:adibridoy@gmail.com).
 
 <!--
 **adib-ridoy/adib-ridoy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
